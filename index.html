@@ -53,24 +53,31 @@
           <p class="desc">신선한 재료의 풍미와 섬세한 파티시에의 손길이 닿은 시그니처 라인업입니다.</p>
         </div>
 
-        <!-- 순수 CSS 카테고리 필터 컨트롤 (스크립트 없이 구동) -->
+        <!-- 순수 CSS 단일 선택 카테고리 필터 컨트롤 (라디오 버튼 적용으로 다중 선택 방지) -->
         <div class="filter-controls">
+          <!-- 필터 0: 전체 보기 (기본 선택) -->
+          <input type="radio" id="filter-all" name="dessert-category" class="filter-radio" checked>
+          <label for="filter-all" class="filter-btn">
+            <span class="badge"></span>
+            ✨ 전체 보기 (All)
+          </label>
+
           <!-- 필터 1: 케이크 & 파이 -->
-          <input type="checkbox" id="filter-cake" class="filter-checkbox">
+          <input type="radio" id="filter-cake" name="dessert-category" class="filter-radio">
           <label for="filter-cake" class="filter-btn">
             <span class="badge"></span>
             🍰 케이크 & 파이 (Cake)
           </label>
 
           <!-- 필터 2: 베이커리 & 구움과자 -->
-          <input type="checkbox" id="filter-pastry" class="filter-checkbox">
+          <input type="radio" id="filter-pastry" name="dessert-category" class="filter-radio">
           <label for="filter-pastry" class="filter-btn">
             <span class="badge"></span>
             🥐 베이커리 & 구움과자 (Pastry)
           </label>
 
           <!-- 필터 3: 아이스크림 & 콜드 디저트 -->
-          <input type="checkbox" id="filter-cold" class="filter-checkbox">
+          <input type="radio" id="filter-cold" name="dessert-category" class="filter-radio">
           <label for="filter-cold" class="filter-btn">
             <span class="badge"></span>
             🍨 아이스크림 & 빙수 (Ice Dessert)
@@ -78,7 +85,7 @@
         </div>
 
         <div class="filter-info">
-          * 카테고리 버튼을 눌러 원하는 디저트만 필터링할 수 있습니다. (다중 선택 가능 / 미선택 시 전체 20종 표시)
+          * 카테고리 버튼을 누르면 해당 디저트만 단일 선택되어 표시됩니다. (다중 선택 방지)
         </div>
 
         <!-- 디저트 카드 그리드 (총 20개 아이템) -->
