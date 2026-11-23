@@ -256,242 +256,242 @@ img {
   flex-wrap: wrap;
 }
 
-  /* 실제 input radio 숨김 */
-  .filter-radio {
-    position: absolute;
-    opacity: 0;
-    width: 0;
-    height: 0;
-    pointer-events: none;
-  }
+/* 실제 input radio 숨김 */
+.filter-radio {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
 
-  /* 체크박스/라디오 label을 예쁜 필터 버튼으로 스타일링 */
-  .filter-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 22px;
-    font-size: 0.95rem;
-    font-weight: 600;
-    color: #5c524c;
-    background-color: #ffffff;
-    border: 1.5px solid #e7ded5;
-    border-radius: 9999px;
-    cursor: pointer;
-    user-select: none;
-    transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
-  }
+/* 체크박스/라디오 label을 예쁜 필터 버튼으로 스타일링 */
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #5c524c;
+  background-color: #ffffff;
+  border: 1.5px solid #e7ded5;
+  border-radius: 9999px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
 
-  .filter-btn:hover {
-    background-color: #f7f1ea;
-    border-color: #d1c1b3;
-    color: #2b2523;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
-  }
+.filter-btn:hover {
+  background-color: #f7f1ea;
+  border-color: #d1c1b3;
+  color: #2b2523;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
 
-  /* 뱃지 도트 */
-  .filter-btn .badge {
-    display: inline-block;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background-color: #d8cec4;
-    transition: background-color 0.2s ease, transform 0.2s ease;
-  }
+/* 뱃지 도트 */
+.filter-btn .badge {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #d8cec4;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
 
-  /* 전체 보기 필터 선택 상태 (기본 활성화) */
-  #filter-all:checked+.filter-btn {
-    background: #2b2523;
-    border-color: #2b2523;
-    color: #ffffff;
-    box-shadow: 0 4px 14px rgba(43, 37, 35, 0.3);
-    transform: translateY(-1px);
-  }
+/* 전체 보기 필터 선택 상태 (기본 활성화) */
+#filter-all:checked+.filter-btn {
+  background: #2b2523;
+  border-color: #2b2523;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(43, 37, 35, 0.3);
+  transform: translateY(-1px);
+}
 
-  #filter-all:checked+.filter-btn .badge {
-    background-color: #fce7cf;
-    transform: scale(1.2);
-  }
+#filter-all:checked+.filter-btn .badge {
+  background-color: #fce7cf;
+  transform: scale(1.2);
+}
 
 
-  /* 케이크 필터 선택 상태 */
-  #filter-cake:checked+.filter-btn {
-    background: #e11d48;
-    border-color: #e11d48;
-    color: #ffffff;
-    box-shadow: 0 4px 14px rgba(225, 29, 72, 0.35);
-    transform: translateY(-1px);
-  }
+/* 케이크 필터 선택 상태 */
+#filter-cake:checked+.filter-btn {
+  background: #e11d48;
+  border-color: #e11d48;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(225, 29, 72, 0.35);
+  transform: translateY(-1px);
+}
 
-  #filter-cake:checked+.filter-btn .badge {
-    background-color: #fecdd3;
-    transform: scale(1.2);
-  }
+#filter-cake:checked+.filter-btn .badge {
+  background-color: #fecdd3;
+  transform: scale(1.2);
+}
 
-  /* 베이커리 필터 선택 상태 */
-  #filter-pastry:checked+.filter-btn {
-    background: #b45309;
-    border-color: #b45309;
-    color: #ffffff;
-    box-shadow: 0 4px 14px rgba(180, 83, 9, 0.35);
-    transform: translateY(-1px);
-  }
+/* 베이커리 필터 선택 상태 */
+#filter-pastry:checked+.filter-btn {
+  background: #b45309;
+  border-color: #b45309;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(180, 83, 9, 0.35);
+  transform: translateY(-1px);
+}
 
-  #filter-pastry:checked+.filter-btn .badge {
-    background-color: #fde68a;
-    transform: scale(1.2);
-  }
+#filter-pastry:checked+.filter-btn .badge {
+  background-color: #fde68a;
+  transform: scale(1.2);
+}
 
-  /* 아이스크림 필터 선택 상태 */
-  #filter-cold:checked+.filter-btn {
-    background: #0284c7;
-    border-color: #0284c7;
-    color: #ffffff;
-    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);
-    transform: translateY(-1px);
-  }
+/* 아이스크림 필터 선택 상태 */
+#filter-cold:checked+.filter-btn {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);
+  transform: translateY(-1px);
+}
 
-  #filter-cold:checked+.filter-btn .badge {
-    background-color: #bae6fd;
-    transform: scale(1.2);
-  }
+#filter-cold:checked+.filter-btn .badge {
+  background-color: #bae6fd;
+  transform: scale(1.2);
+}
 
-  /* 필터 설명 안내 텍스트 */
-  .filter-info {
-    text-align: center;
-    font-size: 0.85rem;
-    color: #9c9187;
-    margin-bottom: 36px;
-  }
+/* 필터 설명 안내 텍스트 */
+.filter-info {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #9c9187;
+  margin-bottom: 36px;
+}
 
-  /* ========================================================
+/* ========================================================
    6. 5열 디저트 그리드 및 카드 디자인
    ======================================================== */
-  .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 24px;
-  }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+}
 
-  /* 개별 디저트 카드 */
-  .gallery-item {
-    background-color: #ffffff;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 4px 16px rgba(43, 37, 35, 0.05), 0 1px 3px rgba(43, 37, 35, 0.03);
-    border: 1px solid #eee6dd;
-    transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-      box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-      border-color 0.28s ease;
-    display: flex;
-    flex-direction: column;
-  }
+/* 개별 디저트 카드 */
+.gallery-item {
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(43, 37, 35, 0.05), 0 1px 3px rgba(43, 37, 35, 0.03);
+  border: 1px solid #eee6dd;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.28s ease;
+  display: flex;
+  flex-direction: column;
+}
 
-  .gallery-item:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 14px 28px -4px rgba(43, 37, 35, 0.12);
-    border-color: #e0d2c3;
-  }
+.gallery-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px -4px rgba(43, 37, 35, 0.12);
+  border-color: #e0d2c3;
+}
 
-  /* 카드 이미지 래퍼 */
-  .image-wrapper {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
-    background-color: #f1eae2;
-  }
+/* 카드 이미지 래퍼 */
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #f1eae2;
+}
 
-  .image-wrapper img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-  }
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
 
-  .gallery-item:hover .image-wrapper img {
-    transform: scale(1.08);
-  }
+.gallery-item:hover .image-wrapper img {
+  transform: scale(1.08);
+}
 
-  /* 가격 뱃지 (이미지 위 플로팅) */
-  .price-tag {
-    position: absolute;
-    bottom: 10px;
-    right: 10px;
-    padding: 4px 10px;
-    background-color: rgba(20, 15, 13, 0.72);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    color: #fff8f0;
-    font-size: 0.8rem;
-    font-weight: 700;
-    border-radius: 8px;
-    letter-spacing: -0.01em;
-  }
+/* 가격 뱃지 (이미지 위 플로팅) */
+.price-tag {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 4px 10px;
+  background-color: rgba(20, 15, 13, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: #fff8f0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 8px;
+  letter-spacing: -0.01em;
+}
 
-  /* 카드 텍스트 바디 */
-  .card-body {
-    padding: 16px;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-  }
+/* 카드 텍스트 바디 */
+.card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
 
-  /* 카테고리 태그 */
-  .category-tag {
-    display: inline-block;
-    align-self: flex-start;
-    font-size: 0.7rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    padding: 3px 8px;
-    border-radius: 6px;
-    margin-bottom: 8px;
-  }
-
-
-  .cake .category-tag {
-    background-color: #ffe4e6;
-    color: #e11d48;
-  }
+/* 카테고리 태그 */
+.category-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
 
 
-  .pastry .category-tag {
-    background-color: #fef3c7;
-    color: #b45309;
-  }
+.cake .category-tag {
+  background-color: #ffe4e6;
+  color: #e11d48;
+}
 
 
-  .cold .category-tag {
-    background-color: #e0f2fe;
-    color: #0284c7;
-  }
+.pastry .category-tag {
+  background-color: #fef3c7;
+  color: #b45309;
+}
 
-  /* 디저트 이름 */
-  .item-title {
-    font-size: 1rem;
-    font-weight: 700;
-    color: #2b2523;
-    margin-bottom: 6px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    letter-spacing: -0.01em;
-  }
 
-  /* 디저트 한줄 설명 */
-  .item-desc {
-    font-size: 0.82rem;
-    color: #7d7269;
-    line-height: 1.45;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
+.cold .category-tag {
+  background-color: #e0f2fe;
+  color: #0284c7;
+}
+
+/* 디저트 이름 */
+.item-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2b2523;
+  margin-bottom: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  letter-spacing: -0.01em;
+}
+
+/* 디저트 한줄 설명 */
+.item-desc {
+  font-size: 0.82rem;
+  color: #7d7269;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 
 /* ========================================================
    7. 순수 CSS 단일 선택 필터 로직 (:has() & :checked)
@@ -499,181 +499,181 @@ img {
    ======================================================== */
 
 
-  /* 케이크 선택 시: 케이크가 아닌 아이템 숨김 & 케이크 표시 */
-  .filter-wrapper:has(#filter-cake:checked) .gallery-item:not(.cake) {
-    display: none;
-  }
+/* 케이크 선택 시: 케이크가 아닌 아이템 숨김 & 케이크 표시 */
+.filter-wrapper:has(#filter-cake:checked) .gallery-item:not(.cake) {
+  display: none;
+}
 
-  .filter-wrapper:has(#filter-cake:checked) .gallery-item.cake {
-    display: flex;
-    animation: cardFadeIn 0.35s ease forwards;
-  }
+.filter-wrapper:has(#filter-cake:checked) .gallery-item.cake {
+  display: flex;
+  animation: cardFadeIn 0.35s ease forwards;
+}
 
-  /* 베이커리 선택 시: 베이커리가 아닌 아이템 숨김 & 베이커리 표시 */
-  .filter-wrapper:has(#filter-pastry:checked) .gallery-item:not(.pastry) {
-    display: none;
-  }
+/* 베이커리 선택 시: 베이커리가 아닌 아이템 숨김 & 베이커리 표시 */
+.filter-wrapper:has(#filter-pastry:checked) .gallery-item:not(.pastry) {
+  display: none;
+}
 
-  .filter-wrapper:has(#filter-pastry:checked) .gallery-item.pastry {
-    display: flex;
-    animation: cardFadeIn 0.35s ease forwards;
-  }
+.filter-wrapper:has(#filter-pastry:checked) .gallery-item.pastry {
+  display: flex;
+  animation: cardFadeIn 0.35s ease forwards;
+}
 
-  .filter-wrapper:has(#filter-cold:checked) .gallery-item:not(.cold) {
-    display: none;
-  }
+.filter-wrapper:has(#filter-cold:checked) .gallery-item:not(.cold) {
+  display: none;
+}
 
-  .filter-wrapper:has(#filter-cold:checked) .gallery-item.cold {
-    display: flex;
-    animation: cardFadeIn 0.35s ease forwards;
-  }
+.filter-wrapper:has(#filter-cold:checked) .gallery-item.cold {
+  display: flex;
+  animation: cardFadeIn 0.35s ease forwards;
+}
 
-  /* 전체 보기 선택 시: 20개 아이템 모두 표시 */
-  .filter-wrapper:has(#filter-all:checked) .gallery-item {
-    display: flex;
-    animation: cardFadeIn 0.35s ease forwards;
-  }
+/* 전체 보기 선택 시: 20개 아이템 모두 표시 */
+.filter-wrapper:has(#filter-all:checked) .gallery-item {
+  display: flex;
+  animation: cardFadeIn 0.35s ease forwards;
+}
 
-  /* ========================================================
+/* ========================================================
    8. 푸터 영역 (Footer)
    ======================================================== */
-  .site-footer {
-    background-color: #221c1a;
-    color: #d1c5bb;
-    padding: 48px 0;
-    text-align: center;
-  }
+.site-footer {
+  background-color: #221c1a;
+  color: #d1c5bb;
+  padding: 48px 0;
+  text-align: center;
+}
 
-  .footer-brand {
-    font-size: 1.15rem;
-    font-weight: 800;
-    letter-spacing: 0.18em;
-    color: #ffffff;
-    margin-bottom: 10px;
-  }
+.footer-brand {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
 
-  .footer-text {
-    font-size: 0.85rem;
-    line-height: 1.6;
-    color: #9e9185;
-  }
+.footer-text {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #9e9185;
+}
 
-  /* ========================================================
+/* ========================================================
    9. 순수 CSS 키프레임 애니메이션
    ======================================================== */
-  @keyframes heroFadeUp {
-    0% {
-      opacity: 0;
-      transform: translateY(28px);
-    }
-
-    100% {
-      opacity: 1;
-      transform: translateY(0);
-    }
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
   }
 
-  @keyframes cardFadeIn {
-    0% {
-      opacity: 0;
-      transform: translateY(12px) scale(0.97);
-    }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
-    100% {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-    }
+@keyframes cardFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
   }
 
-  @keyframes bounceDown {
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
 
-    0%,
-    20%,
-    50%,
-    80%,
-    100% {
-      transform: translate(-50%, 0);
-    }
+@keyframes bounceDown {
 
-    40% {
-      transform: translate(-50%, -10px);
-    }
-
-    60% {
-      transform: translate(-50%, -5px);
-    }
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translate(-50%, 0);
   }
 
-  @keyframes wheelScroll {
-    0% {
-      opacity: 1;
-      transform: translate(-50%, 0);
-    }
-
-    100% {
-      opacity: 0;
-      transform: translate(-50%, 10px);
-    }
+  40% {
+    transform: translate(-50%, -10px);
   }
 
-  /* ========================================================
+  60% {
+    transform: translate(-50%, -5px);
+  }
+}
+
+@keyframes wheelScroll {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+}
+
+/* ========================================================
    10. 반응형 미디어 쿼리 (Responsive Design)
    ======================================================== */
-  @media (max-width: 1200px) {
-    .gallery-grid {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 20px;
-    }
+@media (max-width: 1200px) {
+  .gallery-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 992px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
   }
 
-  @media (max-width: 992px) {
-    .gallery-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-    }
+  .dessert-main-section {
+    padding: 72px 0 96px;
+  }
+}
 
-    .dessert-main-section {
-      padding: 72px 0 96px;
-    }
+@media (max-width: 680px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
   }
 
-  @media (max-width: 680px) {
-    .gallery-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-    }
 
-
-    .hero-section {
-      padding: 30px 20px 80px;
-    }
-
-    .filter-btn {
-      padding: 8px 16px;
-      font-size: 0.86rem;
-    }
-
-    .card-body {
-      padding: 12px;
-    }
-
-    .item-title {
-      font-size: 0.92rem;
-    }
-
-    .item-desc {
-      display: none;
-      /* 모바일에서 깔끔한 카드 비율 유지 */
-    }
+  .hero-section {
+    padding: 30px 20px 80px;
   }
 
-  @media (max-width: 420px) {
-    .gallery-grid {
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-
-    .item-desc {
-      display: -webkit-box;
-    }
+  .filter-btn {
+    padding: 8px 16px;
+    font-size: 0.86rem;
   }
+
+  .card-body {
+    padding: 12px;
+  }
+
+  .item-title {
+    font-size: 0.92rem;
+  }
+
+  .item-desc {
+    display: none;
+    /* 모바일에서 깔끔한 카드 비율 유지 */
+  }
+}
+
+@media (max-width: 420px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .item-desc {
+    display: -webkit-box;
+  }
+}
