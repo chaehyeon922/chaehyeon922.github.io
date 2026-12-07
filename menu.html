@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>메뉴 | 오후 세 시</title>
+    <link href="https://fonts.googleapis.com/css2?family=Birthstone&amp;family=Bodoni+Moda:opsz,wght@6..96,400..700&amp;family=DM+Sans:wght@300;400;500&amp;family=DM+Serif+Display&amp;family=Ramaraja&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=Noto+Serif+KR:wght@300;400&amp;display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="wrap">
+        <input type="checkbox" id="navToggle">
+
+        <header id="header">
+            <div class="inner">
+                <nav class="nav-left">
+                    <ul class="gnb">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="menu.html" class="on">MENU</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="about.html#visit">VISIT</a></li>
+                    </ul>
+                </nav>
+                <h1 class="logo"><a href="index.html"><img src="img/logo.png" alt="오후 세 시 3PM CAFÉ 로고"></a></h1>
+                <nav class="nav-right">
+                    <ul class="gnb">
+                        <li><a href="about.html#reserve">RESERVE</a></li>
+                        <li><a>KR</a></li>
+                        <li><a>CART (0)</a></li>
+                        <li><label for="navToggle" class="hamburger">🍔</label></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <nav class="side-nav">
+            <label for="navToggle" class="btn-close">&times;</label>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="about.html#reserve">RESERVE</a></li>
+            </ul>
+            <p>화–금 11:00–20:00<br>토–일 12:00–20:00</p>
+        </nav>
+        <label for="navToggle" class="side-dim"></label>
+
+        <main>
+            <section class="page-title menu-title">
+                <div class="inner">
+                    <p class="script">our menu</p>
+                    <h2>메뉴</h2>
+                    <p>오늘 오후 세 시엔 무엇을 먹을까요?</p>
+                </div>
+            </section>
+
+            <!-- 메뉴 목록 : 라디오 버튼 필터 + :checked ~ -->
+            <section id="menu-list" class="menu-area">
+                <div class="inner">
+                    <input type="radio" name="filter" id="fAll" class="filter-radio" checked>
+                    <input type="radio" name="filter" id="fCake" class="filter-radio">
+                    <input type="radio" name="filter" id="fGateau" class="filter-radio">
+                    <input type="radio" name="filter" id="fDrink" class="filter-radio">
+
+                    <div class="filter">
+                        <label for="fAll" class="f-all">전체 <span>12</span></label>
+                        <label for="fCake" class="f-cake">케이크 <span>4</span></label>
+                        <label for="fGateau" class="f-gateau">갸또 세크 <span>4</span></label>
+                        <label for="fDrink" class="f-drink">음료 <span>4</span></label>
+                    </div>
+
+                    <ul class="menu-grid">
+                        <li class="menu-card cake">
+                            <a href="#m-c1">
+                                <div class="card-img">
+                                    <img src="img/cake-1.jpg" alt="딸기 생크림 케이크">
+                                <span class="badge">BEST</span>
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">케이크</p>
+                                    <h3>딸기 생크림 케이크</h3>
+                                    <p class="price">6,500원</p>
+                                    <p class="desc">제철 딸기와 우유 생크림의 대표 케이크</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card cake">
+                            <a href="#m-c2">
+                                <div class="card-img">
+                                    <img src="img/cake-2.jpg" alt="바스크 치즈케이크">
+                                <span class="badge">SIGNATURE</span>
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">케이크</p>
+                                    <h3>바스크 치즈케이크</h3>
+                                    <p class="price">6,800원</p>
+                                    <p class="desc">진하게 그을린 꾸덕한 치즈케이크</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card cake">
+                            <a href="#m-c3">
+                                <div class="card-img">
+                                    <img src="img/cake-3.jpg" alt="얼그레이 쉬폰">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">케이크</p>
+                                    <h3>얼그레이 쉬폰</h3>
+                                    <p class="price">6,000원</p>
+                                    <p class="desc">은은한 홍차 향의 폭신한 쉬폰</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card cake">
+                            <a href="#m-c4">
+                                <div class="card-img">
+                                    <img src="img/cake-4.jpg" alt="초코 가나슈 케이크">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">케이크</p>
+                                    <h3>초코 가나슈 케이크</h3>
+                                    <p class="price">7,000원</p>
+                                    <p class="desc">진한 다크 초콜릿 가나슈 케이크</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card gateau">
+                            <a href="#m-s1">
+                                <div class="card-img">
+                                    <img src="img/gateau-1.jpg" alt="버터 휘낭시에">
+                                <span class="badge">NEW</span>
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">갸또 세크</p>
+                                    <h3>버터 휘낭시에</h3>
+                                    <p class="price">2,800원</p>
+                                    <p class="desc">태운 버터 향이 가득한 겉바속촉 휘낭시에</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card gateau">
+                            <a href="#m-s2">
+                                <div class="card-img">
+                                    <img src="img/gateau-2.jpg" alt="레몬 마들렌">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">갸또 세크</p>
+                                    <h3>레몬 마들렌</h3>
+                                    <p class="price">2,800원</p>
+                                    <p class="desc">상큼한 레몬 글레이즈를 입힌 마들렌</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card gateau">
+                            <a href="#m-s3">
+                                <div class="card-img">
+                                    <img src="img/gateau-3.jpg" alt="초코칩 쿠키">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">갸또 세크</p>
+                                    <h3>초코칩 쿠키</h3>
+                                    <p class="price">3,000원</p>
+                                    <p class="desc">초코칩이 콕콕 박힌 쫀득한 쿠키</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card gateau">
+                            <a href="#m-s4">
+                                <div class="card-img">
+                                    <img src="img/gateau-4.jpg" alt="얼그레이 사블레">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">갸또 세크</p>
+                                    <h3>얼그레이 사블레</h3>
+                                    <p class="price">2,500원</p>
+                                    <p class="desc">바삭하게 부서지는 홍차 버터 쿠키</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card drink">
+                            <a href="#m-d1">
+                                <div class="card-img">
+                                    <img src="img/drink-1.jpg" alt="아메리카노">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">음료</p>
+                                    <h3>아메리카노</h3>
+                                    <p class="price">4,000원</p>
+                                    <p class="desc">고소한 원두로 내린 기본 커피</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card drink">
+                            <a href="#m-d2">
+                                <div class="card-img">
+                                    <img src="img/drink-2.jpg" alt="카페라떼">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">음료</p>
+                                    <h3>카페라떼</h3>
+                                    <p class="price">4,800원</p>
+                                    <p class="desc">부드러운 우유 거품을 올린 라떼</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card drink">
+                            <a href="#m-d3">
+                                <div class="card-img">
+                                    <img src="img/drink-3.jpg" alt="딸기 라떼">
+                                <span class="badge">BEST</span>
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">음료</p>
+                                    <h3>딸기 라떼</h3>
+                                    <p class="price">5,800원</p>
+                                    <p class="desc">직접 만든 딸기청을 넣은 생딸기 라떼</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="menu-card drink">
+                            <a href="#m-d4">
+                                <div class="card-img">
+                                    <img src="img/drink-4.jpg" alt="얼그레이 밀크티">
+                                    <span class="card-more">자세히 보기</span>
+                                </div>
+                                <div class="card-txt">
+                                    <p class="card-cat">음료</p>
+                                    <h3>얼그레이 밀크티</h3>
+                                    <p class="price">5,500원</p>
+                                    <p class="desc">진하게 우린 얼그레이 홍차 밀크티</p>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 메뉴 상세 모달 (:target) -->
+            <div id="m-c1" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/cake-1.jpg" alt="딸기 생크림 케이크 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">케이크</p>
+                        <h3>딸기 생크림 케이크</h3>
+                        <p class="pick-eng">Strawberry Shortcake</p>
+                        <p class="modal-desc">제철 딸기를 반으로 갈라 시트 사이사이에 가득 채웠어요. 크림은 달지 않게 올려 끝까지 가볍게 먹을 수 있어요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>6,500원</li>
+                            <li><strong>알레르기</strong>우유, 달걀, 밀</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-c2" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/cake-2.jpg" alt="바스크 치즈케이크 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">케이크</p>
+                        <h3>바스크 치즈케이크</h3>
+                        <p class="pick-eng">Basque Cheesecake</p>
+                        <p class="modal-desc">높은 온도에서 겉을 진하게 그을려 캐러멜 향을 입히고 속은 꾸덕하게 남겼어요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>6,800원</li>
+                            <li><strong>알레르기</strong>우유, 달걀, 밀</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-c3" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/cake-3.jpg" alt="얼그레이 쉬폰 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">케이크</p>
+                        <h3>얼그레이 쉬폰</h3>
+                        <p class="pick-eng">Earl Grey Chiffon</p>
+                        <p class="modal-desc">곱게 간 얼그레이 찻잎을 반죽에 넣어 한 입마다 홍차 향이 은은하게 퍼져요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>6,000원</li>
+                            <li><strong>알레르기</strong>우유, 달걀, 밀</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-c4" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/cake-4.jpg" alt="초코 가나슈 케이크 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">케이크</p>
+                        <h3>초코 가나슈 케이크</h3>
+                        <p class="pick-eng">Chocolate Ganache Cake</p>
+                        <p class="modal-desc">다크 초콜릿 가나슈를 층층이 채워 진하고 묵직한 초콜릿 맛을 냈어요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>7,000원</li>
+                            <li><strong>알레르기</strong>우유, 달걀, 밀, 대두</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-s1" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/gateau-1.jpg" alt="버터 휘낭시에 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">갸또 세크</p>
+                        <h3>버터 휘낭시에</h3>
+                        <p class="pick-eng">Brown Butter Financier</p>
+                        <p class="modal-desc">갈색이 될 때까지 태운 버터와 아몬드 가루로 구워 겉은 바삭하고 속은 촉촉해요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>2,800원</li>
+                            <li><strong>알레르기</strong>우유, 달걀, 밀, 아몬드</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-s2" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/gateau-2.jpg" alt="레몬 마들렌 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">갸또 세크</p>
+                        <h3>레몬 마들렌</h3>
+                        <p class="pick-eng">Lemon Madeleine</p>
+                        <p class="modal-desc">레몬 껍질을 듬뿍 넣어 굽고 새콤한 레몬 글레이즈를 얇게 입혔어요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>2,800원</li>
+                            <li><strong>알레르기</strong>우유, 달걀, 밀</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-s3" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/gateau-3.jpg" alt="초코칩 쿠키 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">갸또 세크</p>
+                        <h3>초코칩 쿠키</h3>
+                        <p class="pick-eng">Chocolate Chip Cookie</p>
+                        <p class="modal-desc">가장자리는 바삭하고 가운데는 쫀득하게, 초코칩을 아낌없이 넣었어요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>3,000원</li>
+                            <li><strong>알레르기</strong>우유, 달걀, 밀, 대두</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-s4" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/gateau-4.jpg" alt="얼그레이 사블레 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">갸또 세크</p>
+                        <h3>얼그레이 사블레</h3>
+                        <p class="pick-eng">Earl Grey Sablé</p>
+                        <p class="modal-desc">버터를 넉넉히 넣어 입에서 바스러지는 식감에 홍차 향을 더했어요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>2,500원</li>
+                            <li><strong>알레르기</strong>우유, 밀</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-d1" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/drink-1.jpg" alt="아메리카노 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">음료</p>
+                        <h3>아메리카노</h3>
+                        <p class="pick-eng">Americano</p>
+                        <p class="modal-desc">고소하고 묵직한 블렌드 원두로 내려 어떤 디저트와도 잘 어울려요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>4,000원</li>
+                            <li><strong>알레르기</strong>없음</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-d2" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/drink-2.jpg" alt="카페라떼 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">음료</p>
+                        <h3>카페라떼</h3>
+                        <p class="pick-eng">Café Latte</p>
+                        <p class="modal-desc">에스프레소에 따뜻한 우유와 부드러운 거품을 올렸어요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>4,800원</li>
+                            <li><strong>알레르기</strong>우유</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-d3" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/drink-3.jpg" alt="딸기 라떼 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">음료</p>
+                        <h3>딸기 라떼</h3>
+                        <p class="pick-eng">Strawberry Latte</p>
+                        <p class="modal-desc">매장에서 직접 담근 딸기청과 우유를 섞어 딸기 과육이 씹혀요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>5,800원</li>
+                            <li><strong>알레르기</strong>우유</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+            <div id="m-d4" class="modal">
+                <div class="modal-content modal-menu">
+                    <a href="#menu-list" class="close-btn">&times;</a>
+                    <img src="img/drink-4.jpg" alt="얼그레이 밀크티 큰 사진">
+                    <div class="modal-txt">
+                        <p class="card-cat">음료</p>
+                        <h3>얼그레이 밀크티</h3>
+                        <p class="pick-eng">Earl Grey Milk Tea</p>
+                        <p class="modal-desc">얼그레이 찻잎을 우유에 오래 우려 진하고 향긋해요.</p>
+                        <ul class="modal-info">
+                            <li><strong>가격</strong>5,500원</li>
+                            <li><strong>알레르기</strong>우유</li>
+                        </ul>
+                        <a href="about.html#reserve" class="btn">미리 주문하기</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 음료 가격표 : table + colspan / rowspan -->
+            <section class="price-sec">
+                <div class="inner price-inner">
+                    <div class="price-txt">
+                        <p class="script">drink price list</p>
+                        <h2 class="cap-title">HOT OR ICED?</h2>
+                        <p>모든 음료는 따뜻하게, 차갑게 모두 주문할 수 있어요.<br>
+                            큰 사이즈는 500원이 추가되고, 디카페인 원두로도 바꿀 수 있어요.</p>
+                    </div>
+                    <table class="price-table">
+                        <caption>음료 가격표 (단위: 원)</caption>
+                        <thead>
+                            <tr>
+                                <th rowspan="2">메뉴</th>
+                                <th colspan="2">HOT</th>
+                                <th colspan="2">ICED</th>
+                            </tr>
+                            <tr>
+                                <th>Regular</th>
+                                <th>Large</th>
+                                <th>Regular</th>
+                                <th>Large</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>아메리카노</td>
+                                <td>4,000</td>
+                                <td>4,500</td>
+                                <td>4,000</td>
+                                <td>4,500</td>
+                            </tr>
+                            <tr>
+                                <td>카페라떼</td>
+                                <td>4,800</td>
+                                <td>5,300</td>
+                                <td>4,800</td>
+                                <td>5,300</td>
+                            </tr>
+                            <tr>
+                                <td>딸기 라떼</td>
+                                <td colspan="2">ICED만 가능</td>
+                                <td>5,800</td>
+                                <td>6,300</td>
+                            </tr>
+                            <tr>
+                                <td>얼그레이 밀크티</td>
+                                <td>5,500</td>
+                                <td>6,000</td>
+                                <td>5,500</td>
+                                <td>6,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 세트 메뉴 -->
+            <section class="set-sec">
+                <div class="inner">
+                    <div class="sec-head">
+                        <p class="script">3 pm set</p>
+                        <h2 class="cap-title">BETTER TOGETHER</h2>
+                        <p class="sec-desc">오후 2시부터 4시까지만 주문할 수 있는 세트예요.</p>
+                    </div>
+                    <ul class="set-list">
+                        <li>
+                            <p class="set-name">혼자 쉬는 세트</p>
+                            <p class="set-menu">케이크 1 + 음료 1</p>
+                            <p class="set-price">9,900원</p>
+                        </li>
+                        <li class="set-best">
+                            <span class="badge">BEST</span>
+                            <p class="set-name">둘이 나누는 세트</p>
+                            <p class="set-menu">케이크 1 + 갸또 세크 2 + 음료 2</p>
+                            <p class="set-price">19,500원</p>
+                        </li>
+                        <li>
+                            <p class="set-name">선물 상자 세트</p>
+                            <p class="set-menu">갸또 세크 6개 + 리본 포장</p>
+                            <p class="set-price">16,000원</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="cta">
+                <div class="inner">
+                    <h2>직접 맛보러 오세요</h2>
+                    <p>갓 구운 디저트는 매장에서 가장 맛있어요.</p>
+                    <a href="about.html#visit" class="btn">카페 오시는 길</a>
+                </div>
+            </section>
+        </main>
+
+        <footer id="footer">
+            <div class="inner footer-inner">
+                <div class="footer-brand">
+                    <img src="img/logo-light.png" alt="오후 세 시 3PM CAFÉ 로고">
+                    <p>골목 끝 작은 디저트 카페</p>
+                </div>
+                <ul class="footer-menu">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="about.html#reserve">RESERVE</a></li>
+                </ul>
+                <div class="footer-info">
+                    <p>서울시 ○○구 ○○로 15, 1층</p>
+                    <p>02-123-4567 · Instagram @cafe_3pm</p>
+                    <p>화–금 11:00–20:00 · 토–일 12:00–20:00 · 월 휴무</p>
+                </div>
+            </div>
+            <p class="copy">&copy; 2026 오후 세 시. All rights reserved.</p>
+        </footer>
+
+        <a href="#wrap" class="top-btn">TOP</a>
+    </div>
+</body>
+</html>
