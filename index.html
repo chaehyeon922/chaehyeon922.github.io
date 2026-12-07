@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>오후 세 시 | 동네 디저트 카페</title>
+    <link href="https://fonts.googleapis.com/css2?family=Birthstone&amp;family=Bodoni+Moda:opsz,wght@6..96,400..700&amp;family=DM+Sans:wght@300;400;500&amp;family=DM+Serif+Display&amp;family=Ramaraja&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=Noto+Serif+KR:wght@300;400&amp;display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="wrap">
+        <!-- 햄버거 메뉴용 체크박스 (화면이 좁을 때만 보임) -->
+        <input type="checkbox" id="navToggle">
+
+        <header id="header">
+            <div class="inner">
+                <nav class="nav-left">
+                    <ul class="gnb">
+                        <li><a href="index.html" class="on">HOME</a></li>
+                        <li><a href="menu.html">MENU</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="about.html#visit">VISIT</a></li>
+                    </ul>
+                </nav>
+                <h1 class="logo"><a href="index.html"><img src="img/logo.png" alt="오후 세 시 3PM CAFÉ 로고"></a></h1>
+                <nav class="nav-right">
+                    <ul class="gnb">
+                        <li><a href="about.html#reserve">RESERVE</a></li>
+                        <li><a>KR</a></li>
+                        <li><a>CART (0)</a></li>
+                        <li><label for="navToggle" class="hamburger"><span></span><span></span><span></span></label></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- 사이드 메뉴 -->
+        <nav class="side-nav">
+            <label for="navToggle" class="btn-close">&times;</label>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="about.html#reserve">RESERVE</a></li>
+            </ul>
+            <p>화–금 11:00–20:00<br>토–일 12:00–20:00</p>
+        </nav>
+        <label for="navToggle" class="side-dim"></label>
+
+        <main>
+            <!-- HERO : 자동 페이드 슬라이드 -->
+            <section class="hero">
+                <ul class="hero-slide">
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+                <div class="inner hero-inner">
+                    <p class="hero-badge">Open daily from 11 am</p>
+                    <h2><img src="img/hero-title.png" alt="A Sweet Pause at 3 PM"></h2>
+                    <p class="hero-sub">골목 끝 작은 디저트 카페에서 보내는 하루 중 가장 달콤한 쉼표</p>
+                    <div class="hero-btns">
+                        <a href="menu.html" class="btn">Explore Menu</a>
+                        <a href="about.html#reserve" class="btn btn-light">자리 예약하기</a>
+                    </div>
+                </div>
+                <a href="#pick" class="scroll-down">scroll<span></span></a>
+            </section>
+
+            <!-- 흐르는 글자 띠 -->
+            <div class="marquee">
+                <div class="marquee-track">
+                    <ul>
+                        <li>Freshly Baked Every Morning</li>
+                        <li class="script">strawberry cake</li>
+                        <li>Basque Cheesecake</li>
+                        <li class="script">brown butter financier</li>
+                        <li>Earl Grey Chiffon</li>
+                        <li class="script">see you at 3 pm</li>
+                    </ul>
+                    <ul>
+                        <li>Freshly Baked Every Morning</li>
+                        <li class="script">strawberry cake</li>
+                        <li>Basque Cheesecake</li>
+                        <li class="script">brown butter financier</li>
+                        <li>Earl Grey Chiffon</li>
+                        <li class="script">see you at 3 pm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- TODAY'S PICK : 라디오 버튼 슬라이드 -->
+            <section id="pick" class="pick">
+                <div class="inner">
+                    <div class="sec-head">
+                        <p class="script">today's pick</p>
+                        <h2 class="cap-title">WHAT TO EAT AT 3 PM</h2>
+                        <p class="sec-desc">오늘 오후에 가장 잘 어울리는 세 가지를 골라 봤어요.</p>
+                    </div>
+
+                    <input type="radio" name="pick" id="pick1" class="pick-radio" checked>
+                    <input type="radio" name="pick" id="pick2" class="pick-radio">
+                    <input type="radio" name="pick" id="pick3" class="pick-radio">
+
+                    <div class="pick-view">
+                        <ul class="pick-track">
+                            <li class="pick-item">
+                                <div class="pick-img">
+                                    <img src="img/cake-1.jpg" alt="딸기 생크림 케이크 한 조각">
+                                    <span class="pick-no">01</span>
+                                </div>
+                                <div class="pick-txt">
+                                    <p class="tag">BEST · 시즌 한정</p>
+                                    <h3>딸기 생크림 케이크</h3>
+                                    <p class="pick-eng">Strawberry Shortcake</p>
+                                    <p class="pick-desc">제철 딸기를 반으로 갈라 시트 사이사이에 가득 채웠어요. 우유 생크림은 달지 않게, 시트는 촉촉하게 구워 마지막 한 입까지 가볍게 먹을 수 있어요.</p>
+                                    <p class="pick-price">6,500원</p>
+                                    <div class="pick-ctrl">
+                                        <label for="pick3" class="pick-arrow">←</label>
+                                        <label for="pick2" class="pick-arrow">→</label>
+                                        <a href="menu.html" class="link-more">메뉴 전체 보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="pick-item">
+                                <div class="pick-img">
+                                    <img src="img/cake-2.jpg" alt="바스크 치즈케이크 한 조각">
+                                    <span class="pick-no">02</span>
+                                </div>
+                                <div class="pick-txt">
+                                    <p class="tag">SIGNATURE</p>
+                                    <h3>바스크 치즈케이크</h3>
+                                    <p class="pick-eng">Basque Cheesecake</p>
+                                    <p class="pick-desc">높은 온도에서 겉을 진하게 그을려 캐러멜 향을 입히고, 속은 꾸덕하게 남겼어요. 진한 아메리카노와 함께 먹으면 가장 맛있어요.</p>
+                                    <p class="pick-price">6,800원</p>
+                                    <div class="pick-ctrl">
+                                        <label for="pick1" class="pick-arrow">←</label>
+                                        <label for="pick3" class="pick-arrow">→</label>
+                                        <a href="menu.html" class="link-more">메뉴 전체 보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="pick-item">
+                                <div class="pick-img">
+                                    <img src="img/gateau-1.jpg" alt="접시에 담긴 버터 휘낭시에">
+                                    <span class="pick-no">03</span>
+                                </div>
+                                <div class="pick-txt">
+                                    <p class="tag">NEW</p>
+                                    <h3>버터 휘낭시에</h3>
+                                    <p class="pick-eng">Brown Butter Financier</p>
+                                    <p class="pick-desc">갈색이 될 때까지 태운 버터와 아몬드 가루로 구워 겉은 바삭하고 속은 촉촉해요. 오후 세 시쯤 가장 많이 나가는 구움과자예요.</p>
+                                    <p class="pick-price">2,800원</p>
+                                    <div class="pick-ctrl">
+                                        <label for="pick2" class="pick-arrow">←</label>
+                                        <label for="pick1" class="pick-arrow">→</label>
+                                        <a href="menu.html" class="link-more">메뉴 전체 보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pick-dots">
+                        <label for="pick1" class="dot1">1</label>
+                        <label for="pick2" class="dot2">2</label>
+                        <label for="pick3" class="dot3">3</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OUR STORY : 타임라인 -->
+            <section class="story-sec">
+                <div class="inner story-sec-inner">
+                    <div class="story-sec-txt">
+                        <p class="script">our story</p>
+                        <h2 class="cap-title">IT ALL STARTED<br>AT 3 PM</h2>
+                        <p>오후 세 시는 작은 주방과 손때 묻은 레시피 노트 한 권에서 시작했어요.
+                            친구들과 나눠 먹던 케이크가 주말마다 조금씩 늘어나더니, 어느새 골목 끝 작은 디저트 카페가 되었어요.
+                            지금도 처음처럼 매일 아침 조금씩, 넉넉한 버터로 직접 구워요.</p>
+                        <a href="about.html" class="btn btn-line">카페 이야기 더 보기</a>
+                    </div>
+                    <div class="timeline-wrap">
+                        <span class="timeline-line"></span>
+                        <ul class="timeline">
+                        <li>
+                            <span class="year">2022</span>
+                            <span class="dot"></span>
+                            <span class="event">작은 주방에서 구운 첫 케이크</span>
+                        </li>
+                        <li>
+                            <span class="year">2024</span>
+                            <span class="dot"></span>
+                            <span class="event">골목 끝에 오후 세 시 문을 열다</span>
+                        </li>
+                        <li>
+                            <span class="year">2025</span>
+                            <span class="dot"></span>
+                            <span class="event">계절마다 바뀌는 시즌 케이크 시작</span>
+                        </li>
+                        <li>
+                            <span class="year script">today</span>
+                            <span class="dot"></span>
+                            <span class="event">동네 단골들과 함께하는 디저트 카페</span>
+                        </li>
+                    </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AT A GLANCE : 숫자 -->
+            <section class="numbers-sec">
+                <div class="inner numbers-inner">
+                    <div class="numbers-txt">
+                        <p class="script">at a glance</p>
+                        <h2 class="cap-title">A FEW SWEET NUMBERS</h2>
+                        <ul class="numbers">
+                            <li><strong>20+</strong><span>매일 아침 굽는 디저트</span></li>
+                            <li><strong>3년</strong><span>동네와 함께한 시간</span></li>
+                            <li><strong>4</strong><span>계절마다 바뀌는 시즌 메뉴</span></li>
+                            <li><strong>100%</strong><span>매장에서 직접 굽기</span></li>
+                            <li><strong>12</strong><span>함께하는 동네 농가와 공방</span></li>
+                            <li><strong>6일</strong><span>일주일에 문 여는 날</span></li>
+                        </ul>
+                    </div>
+                    <div class="numbers-img">
+                        <img src="img/cake-whole.png" alt="딸기 생크림 홀케이크">
+                        <p class="float-tag">whole cake<br><span>pre-order</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OUR PHILOSOPHY : 이미지 + 카드 3장 -->
+            <section class="philosophy-sec">
+                <div class="inner">
+                    <div class="sec-head light">
+                        <p class="script">our philosophy</p>
+                        <h2 class="cap-title">THE GOOD STUFF</h2>
+                    </div>
+                    <ul class="philosophy-list">
+                        <li>
+                            <span class="ph-no">01</span>
+                            <strong>Made from scratch</strong>
+                            <p>좋은 버터와 재료로, 반죽부터 매장 주방에서 직접 만들어요.</p>
+                        </li>
+                        <li>
+                            <span class="ph-no">02</span>
+                            <strong>Seasonal by nature</strong>
+                            <p>봄에는 딸기, 여름에는 복숭아처럼 계절이 메뉴를 정해요.</p>
+                        </li>
+                        <li>
+                            <span class="ph-no">03</span>
+                            <strong>Made to share</strong>
+                            <p>작은 휘낭시에 하나도 함께 나눌 때 가장 맛있다고 믿어요.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- GALLERY : grid-template-areas + :target 모달 -->
+            <section id="gallery" class="gallery-sec">
+                <div class="inner">
+                    <div class="sec-head">
+                        <p class="script">moments at 3 pm</p>
+                        <h2 class="cap-title">@CAFE_3PM</h2>
+                        <p class="sec-desc">사진을 누르면 크게 볼 수 있어요.</p>
+                    </div>
+                    <ul class="gallery">
+                        <li><a href="#g1"><img src="img/main.jpg" alt="꽃으로 꾸민 카페 입구"><span>entrance</span></a></li>
+                        <li><a href="#g2"><img src="img/cake-1.jpg" alt="딸기 생크림 케이크"><span>strawberry</span></a></li>
+                        <li><a href="#g3"><img src="img/gateau-1.jpg" alt="버터 휘낭시에"><span>financier</span></a></li>
+                        <li><a href="#g4"><img src="img/hero-2.jpg" alt="꽃이 가득한 카페 내부"><span>inside</span></a></li>
+                        <li><a href="#g5"><img src="img/cake-2.jpg" alt="바스크 치즈케이크"><span>cheesecake</span></a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 갤러리 모달 -->
+            <div id="g1" class="modal">
+                <div class="modal-content">
+                    <a href="#gallery" class="close-btn">&times;</a>
+                    <img src="img/main.jpg" alt="꽃으로 꾸민 카페 입구 큰 사진">
+                    <p>꽃으로 꾸민 오후 세 시의 입구</p>
+                </div>
+            </div>
+            <div id="g2" class="modal">
+                <div class="modal-content">
+                    <a href="#gallery" class="close-btn">&times;</a>
+                    <img src="img/cake-1.jpg" alt="딸기 생크림 케이크 큰 사진">
+                    <p>제철 딸기를 가득 올린 딸기 생크림 케이크</p>
+                </div>
+            </div>
+            <div id="g3" class="modal">
+                <div class="modal-content">
+                    <a href="#gallery" class="close-btn">&times;</a>
+                    <img src="img/gateau-1.jpg" alt="버터 휘낭시에 큰 사진">
+                    <p>갓 구워 나온 버터 휘낭시에</p>
+                </div>
+            </div>
+            <div id="g4" class="modal">
+                <div class="modal-content">
+                    <a href="#gallery" class="close-btn">&times;</a>
+                    <img src="img/hero-2.jpg" alt="꽃이 가득한 카페 내부 큰 사진">
+                    <p>햇살이 드는 창가 자리</p>
+                </div>
+            </div>
+            <div id="g5" class="modal">
+                <div class="modal-content">
+                    <a href="#gallery" class="close-btn">&times;</a>
+                    <img src="img/cake-2.jpg" alt="바스크 치즈케이크 큰 사진">
+                    <p>겉은 그을리고 속은 꾸덕한 바스크 치즈케이크</p>
+                </div>
+            </div>
+
+            <!-- VISIT 배너 -->
+            <section class="cafe-preview">
+                <div class="inner preview-inner">
+                    <p class="script">come say hi</p>
+                    <h2>A Sunlit Little Dessert Café<br>at the End of the Alley</h2>
+                    <p>오후 세 시에 잠깐 들러 쉬어 가세요.</p>
+                    <ul class="preview-info">
+                        <li><strong>화–금</strong>11:00–20:00</li>
+                        <li><strong>토–일</strong>12:00–20:00</li>
+                        <li><strong>월요일</strong>휴무</li>
+                    </ul>
+                    <a href="about.html#visit" class="btn btn-light">오시는 길 보기</a>
+                </div>
+            </section>
+        </main>
+
+        <footer id="footer">
+            <div class="inner footer-inner">
+                <div class="footer-brand">
+                    <img src="img/logo-light.png" alt="오후 세 시 3PM CAFÉ 로고">
+                    <p>골목 끝 작은 디저트 카페</p>
+                </div>
+                <ul class="footer-menu">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="about.html#reserve">RESERVE</a></li>
+                </ul>
+                <div class="footer-info">
+                    <p>서울시 ○○구 ○○로 15, 1층</p>
+                    <p>02-123-4567 · Instagram @cafe_3pm</p>
+                    <p>화–금 11:00–20:00 · 토–일 12:00–20:00 · 월 휴무</p>
+                </div>
+            </div>
+            <p class="copy">&copy; 2026 오후 세 시. All rights reserved.</p>
+        </footer>
+
+        <a href="#wrap" class="top-btn">TOP</a>
+    </div>
+</body>
+</html>
